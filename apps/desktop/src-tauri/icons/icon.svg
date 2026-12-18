@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1858"/>
+      <stop offset="0.5" stop-color="#141233"/>
+      <stop offset="1" stop-color="#0A2430"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#C6BCFF"/>
+      <stop offset="0.45" stop-color="#8B7CFF"/>
+      <stop offset="1" stop-color="#5A48D8"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#FFA7D6"/>
+      <stop offset="0.5" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#C13C86"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#7BF2CB"/>
+      <stop offset="0.5" stop-color="#40C99A"/>
+      <stop offset="1" stop-color="#1C9480"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#FFF4DF"/>
+      <stop offset="1" stop-color="#FFD49A"/>
+    </radialGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="0.4" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <clipPath id="tile">
+      <rect x="56" y="56" width="912" height="912" rx="224"/>
+    </clipPath>
+    <filter id="blurL" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="110"/>
+    </filter>
+    <filter id="blurM" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#05030F" flood-opacity="0.5"/>
+    </filter>
+    <filter id="orbGlow" x="-160%" y="-160%" width="420%" height="420%">
+      <feGaussianBlur stdDeviation="20" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#tile)">
+    <rect x="56" y="56" width="912" height="912" fill="url(#bg)"/>
+    <ellipse cx="248" cy="196" rx="440" ry="390" fill="#7C6BFF" opacity="0.9" filter="url(#blurL)"/>
+    <ellipse cx="804" cy="806" rx="430" ry="390" fill="#2FD3A3" opacity="0.72" filter="url(#blurL)"/>
+    <ellipse cx="856" cy="188" rx="310" ry="290" fill="#F472B6" opacity="0.42" filter="url(#blurL)"/>
+    <ellipse cx="196" cy="850" rx="340" ry="310" fill="#61C7FF" opacity="0.4" filter="url(#blurL)"/>
+    <circle cx="512" cy="500" r="360" fill="#0B091D" opacity="0.34" filter="url(#blurM)"/>
+
+    <!-- fan of three cards forming a nest -->
+    <g filter="url(#shadow)">
+      <g transform="rotate(-27 512 640)">
+        <rect x="407" y="320" width="210" height="310" rx="58" fill="url(#teal)"/>
+        <rect x="407" y="320" width="210" height="310" rx="58" fill="none" stroke="url(#cardStroke)" stroke-width="4"/>
+      </g>
+      <g transform="rotate(27 512 640)">
+        <rect x="407" y="320" width="210" height="310" rx="58" fill="url(#pink)"/>
+        <rect x="407" y="320" width="210" height="310" rx="58" fill="none" stroke="url(#cardStroke)" stroke-width="4"/>
+      </g>
+      <rect x="407" y="320" width="210" height="310" rx="58" fill="url(#violet)"/>
+      <rect x="407" y="320" width="210" height="310" rx="58" fill="none" stroke="url(#cardStroke)" stroke-width="4"/>
+
+      <!-- folder mark on the front card -->
+      <path d="M 466 456 H 492 A 10 10 0 0 1 500 460 L 514 477 H 558 A 14 14 0 0 1 572 491 V 546 A 14 14 0 0 1 558 560 H 466 A 14 14 0 0 1 452 546 V 470 A 14 14 0 0 1 466 456 Z" fill="#FFFFFF" fill-opacity="0.95"/>
+    </g>
+
+    <!-- glowing egg held by the nest -->
+    <circle cx="512" cy="276" r="74" fill="#FFF1D6" opacity="0.35" filter="url(#blurM)"/>
+    <circle cx="512" cy="276" r="66" fill="url(#orb)" filter="url(#orbGlow)"/>
+    <ellipse cx="490" cy="252" rx="18" ry="12" fill="#FFFFFF" opacity="0.75" transform="rotate(-28 490 252)"/>
+
+    <!-- sparkles -->
+    <path d="M 660 196 L 668 216 L 688 224 L 668 232 L 660 252 L 652 232 L 632 224 L 652 216 Z" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M 364 232 L 369 244 L 381 249 L 369 254 L 364 266 L 359 254 L 347 249 L 359 244 Z" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+
+  <rect x="56" y="56" width="912" height="912" rx="224" fill="none" stroke="url(#stroke)" stroke-width="6"/>
+</svg>
