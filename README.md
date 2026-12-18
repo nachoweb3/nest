@@ -41,9 +41,19 @@ NEST is a free, open-source desktop organizer built with Tauri, Rust and React. 
 | `Ctrl K` / `Cmd K` or `/` | Focus the search box |
 | `Esc` | Clear the search |
 
-## Download and run
+## Download
 
-> NEST is in early development (v0.1.0). Prebuilt installers are not published yet. Build it from source:
+Download the latest release from the [Releases page](https://github.com/nachoweb3/nest/releases/latest):
+
+- **Windows:** `NEST_0.1.0_x64-setup.exe` (installer) or `NEST_0.1.0_x64_en-US.msi`.
+- **macOS:** the `.dmg` for Apple Silicon (`aarch64`) or Intel (`x64`).
+- **Linux:** the `.AppImage`, `.deb` or `.rpm`.
+
+The builds are not code-signed yet. On Windows, SmartScreen can show a warning: click **More info** and then **Run anyway**. On macOS, right-click the app and choose **Open** the first time.
+
+Installers are built and published automatically by GitHub Actions when a version tag is pushed (`.github/workflows/release.yml`).
+
+## Run from source
 
 ### Requirements
 
@@ -111,7 +121,7 @@ nest/
 │     ├─ src/platform.rs    Overlay capability checks
 │     └─ src/lib.rs         Tauri commands, background image and window state
 ├─ docs/                    Architecture, security notes and screenshots
-└─ .github/workflows/       CI workflow
+└─ .github/workflows/       CI and release workflows
 ```
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/SECURITY.md](docs/SECURITY.md) for details.
